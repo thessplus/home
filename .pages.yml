@@ -12,8 +12,10 @@ content:
     filename: "{year}-{month}-{day}-{title}.md"
     view:
       primary: title
-      sort: date
-      order: desc
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
     fields:
       - name: title
         label: Article Title
