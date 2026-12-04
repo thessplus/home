@@ -3,8 +3,8 @@ title: The One Where Timing Pays Off
 date: 2026-12-04
 category: Profits
 description: >-
-  Profitable growth is not just about knowing where to invest, but also
-  recognizing when the time is right.
+  Profitable growth is not just about knowing where to invest, but recognizing
+  when the time is right.
 ---
 One of the joys of building a business is seeing it take shape, from its branding and packaging to its people, systems, and processes. For startups and small businesses, these are tangible signs of progress that can be quite rewarding for founders. But how much of that progress translates into a healthier business? **Not everything worth pursuing needs to be pursued at the same time.**
 
