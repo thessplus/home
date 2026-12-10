@@ -280,8 +280,3 @@ a {
     flex-wrap: wrap;
   }
 }
-
-/* The Plus Side closing statement */
-.article-body > p:last-of-type > strong {
-  color: var(--terracotta);
-}
