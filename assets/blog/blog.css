@@ -281,7 +281,7 @@ a {
   }
 }
 
-/* The Plus Side closing line */
-.article-body > p:last-child {
+/* The Plus Side closing statement */
+.article-body > p:last-of-type > strong {
   color: var(--terracotta);
 }
