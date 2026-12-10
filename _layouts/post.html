@@ -191,9 +191,32 @@
  </footer>
 
 <script>
-document.querySelectorAll('.article-body p').forEach(function (p) {
-  if (p.textContent.trim().startsWith('The Plus Side?')) {
-    p.classList.add('plus-side-closing');
+// Color only the closing statement, even when it follows other text
+// within the second paragraph. Keep existing bold and italic markup.
+document.querySelectorAll('.article-body p').forEach(function (paragraph) {
+  const marker = 'The Plus Side?';
+  const text = paragraph.textContent;
+  const markerIndex = text.indexOf(marker);
+  if (markerIndex === -1) return;
+
+  const walker = document.createTreeWalker(paragraph, NodeFilter.SHOW_TEXT);
+  let currentNode;
+  let charIndex = 0;
+
+  while ((currentNode = walker.nextNode())) {
+    const nextIndex = charIndex + currentNode.textContent.length;
+    if (markerIndex < nextIndex) {
+      const range = document.createRange();
+      range.setStart(currentNode, markerIndex - charIndex);
+      range.setEnd(paragraph, paragraph.childNodes.length);
+
+      const closing = document.createElement('span');
+      closing.className = 'plus-side-closing';
+      closing.appendChild(range.extractContents());
+      range.insertNode(closing);
+      break;
+    }
+    charIndex = nextIndex;
   }
 });
 </script>
