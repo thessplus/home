@@ -97,6 +97,12 @@
         font-size: 1rem;
       }
     }
+    
+/* The Plus Side closing statement only */
+.article-body .plus-side-closing {
+  color: var(--terracotta);
+}
+
   </style>
 </head>
 
@@ -183,6 +189,14 @@
 
     </div>
  </footer>
+
+<script>
+document.querySelectorAll('.article-body p').forEach(function (p) {
+  if (p.textContent.trim().startsWith('The Plus Side?')) {
+    p.classList.add('plus-side-closing');
+  }
+});
+</script>
 
 <!-- Cloudflare Web Analytics -->
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c1a5933341db47a588f3c5120fb3c3b4"}'></script>
