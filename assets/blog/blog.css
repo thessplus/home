@@ -280,3 +280,8 @@ a {
     flex-wrap: wrap;
   }
 }
+
+/* The Plus Side closing line */
+.article-body > p:last-child {
+  color: var(--terracotta);
+}
